@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Terneuzen</title>
+        
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300,500,700&display=swap" rel="stylesheet">
+
+        <style>
+            body {
+                margin: 0;
+                font-family: 'Roboto', sans-serif;
+            }
+
+        /*MOBILE FIRST*/
+
+        header {
+            background-image: url('terneuzen.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin: 0;
+            font-weight: 700;
+            text-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /*links*/
+        .left {
+            background: #2596be;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .left ul {
+            padding-left: 20px;
+        }
+
+        /*rechts*/
+        .right {
+            background: #e0f0ff;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .article {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .article img {
+            width: 120px;
+            height: auto;
+            margin-left: 15px;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+
+        /*MEDIA QUERIES*/
+        @media (min-width: 768px) {
+            main {
+                grid-template-columns: 11fr 1fr;
+            }
+            .left {
+                grid-column: span 2;
+            }
+            .right {
+                grid-column: span 9;
+            }
+        }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Terneuzen</h1>
+        </header>
+        <main>
+            <!--links-->
+            <section class="left">
+                <h2>Feitjes over Terneuzen</h2>
+                <ul>
+                    <li>Terneuzen ligt aan de westerschelde.</li>
+                    <li>Het is de grootste stad van Zeeuws-Vlaanderen.</li>
+                    <li>De stad heeft een belangrijke havenfunctie.</li>
+                    <li>Het Scheldeboord biedt utzicht op de grote zeeschepen.</li>
+                    <li>De mythe van de Vliegende Hollander is met Terneuzen verbonden.</li>
+                </ul>
+            </section>
+
+            <!--rechts-->
+            <section class="right">
+                <article class="article">
+                    <div>
+                        <h3>Het Portaal van Vlaanderen</h3>
+                        <p>Het Portaal van Vlaanderen is een bezoekerscentrum waar je alles leert over de sluizen,
+                            scheepvaart en de haven van Terneuzen. Rondleidingen brengen je dicht bij indrukewekkende zeeschepen die de sluizen passeren.</p>
+                    </div>
+                    <img src="portaal.jpg" alt="Het Portaal van Vlaanderen">
+                </article>
+
+                <article class="article">
+                    <div>
+                        <h3>De Vliegende Hollander</h3>
+                        <p>Volgens het boek The Phantom Ship speelt het verhaal zich af in het 17e eeuwse Katholieke dorpje “Terneuse”. De verhaallijn van The Phantom Ship is als volgt:
+
+                            Op haar sterfbed verteld Catherine, de vrouw van kapitein VanderDecken aan haar zoon Philip wat er met zijn vader is gebeurd. Zeventien jaar geleden verscheen Willem VanderDecken als spookgedaante bij haar. Hij verteld dat hij niet dood is, maar ook niet meer in het land van de levenden is. Hij heeft geprobeerd om 2 x 9 weken rond de Kaap de varen. Zijn bemanning smeekte hem terug te keren naar de Tafelbaai, maar dat weigerde hij. De opstandige bemanning weet kapitein VanderDecken vast te binden. Toen de stuurman de kraag van VanderDecken probeerde te pakken, werd hij door VanderDecken geslagen, hierdoor struikelde hij en viel hij van boord en verdronk. VanderDecken zat vol met woedde en “zwoer bij den splinter van het Heilig Kruis” dat hij om de Kaap zou varen, "ten spijt van storm en hooge zeeën, van de bliksems des hemels, of der hel, als zou ik ook tot den dag des oordeels daartegen worstelen". Het splinter bevond zich in een medaillon om de hals van zijn vrouw Catherine. 
+                            De kamer waarin Willem aan zijn vrouw was verschenen werd vervolgens door Catherina afgesloten. Sindsdien zwerft het spookschip tegen de wind in over de wereldzeeën. De bemanning is dood en verricht zwijgend haar taken, zonder antwoord te geven aan de kapitein. Kapitein Van der Decken moest blijven leven. Hij staat aan het roer en brengt ongeluk en verderf      aan ieder schip dat hij tegenkomt.
+                            Nadat Philip’s moeder sterft gaat hij naar Amsterdam en monstert aan op een van de schepen en gaat op zoek naar zijn vader. Uiteindelijk lukt het hem om zijn vader te vinden en de vloek te verbreken.</p>
+                    </div>
+                    <img src="vliegende.jpg" alt="De Vliegende Hollander">
+                </article>
+            </section>
+        </main>
+        <footer>
+            &copy; 2026 Ternuezen - Informatieve voorbeeldpagina
+        </footer>
+    </body>
+</html>
